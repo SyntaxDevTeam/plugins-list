@@ -93,5 +93,10 @@
         "name": "plHideX",
         "uuid": "01a0df33-42a8-76a8-9b0c-2cddb880fe46",
         "prior": 19
+    },
+    {
+        "name": "StaffModeX",
+        "uuid": "01a11786-403b-75db-af1f-6067188be3fa",
+        "prior": 20
     }
 ]
