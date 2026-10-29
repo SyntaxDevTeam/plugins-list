@@ -98,5 +98,25 @@
         "name": "StaffModeX",
         "uuid": "01a11786-403b-75db-af1f-6067188be3fa",
         "prior": 20
+    },
+    {
+        "name": "PunisherX-Proxy-Bridge",
+        "uuid": "476bfd31-2bfe-4bbf-a0de-fee087555ae0",
+        "prior": 21
+    },
+    {
+        "name": "AuthGatewayX for SyntaxDevTeam",
+        "uuid": "40c4e0c2-4aa5-45ac-af26-8766d77f8222",
+        "prior": 22
+    },
+    {
+        "name": "PlayerProfileBridge",
+        "uuid": "c43608fd-3492-4e5d-8a03-1072098aabe7",
+        "prior": 23
+    },
+    {
+        "name": "EventureX",
+        "uuid": "8921c4ca-e38e-4e54-b28b-33faed06c192",
+        "prior": 24
     }
 ]
